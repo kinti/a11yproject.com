@@ -1169,6 +1169,12 @@
 			"url": "https://a11y-automation.dev/"
 		},
 		{
+      "title": "a11y-toolkit",
+      "description": "Open-source toolkit for automated WCAG 2.2 checks on web pages and local HTML. Its command-line interface reports the WCAG criterion, severity, and remediation guidance for each finding.",
+      "additional": "Jesús Quintana Fernández",
+      "url": "https://github.com/kinti/a11y-toolkit"
+    },
+		{
 			"title": "Accessify",
 			"description": "Run a free website performance test and get actionable tips on how to optimize it.",
 			"additional": "Accessify",
